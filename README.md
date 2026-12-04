@@ -21,6 +21,11 @@ A text-based terminal game built as part of the **Data Analyst Bootcamp** at **I
 
 ## 📂 Project Structure
 
+├── main.ipynb # Main notebook with the game implementation
+├── game.py # Core game logic (deck, cards, game flow)
+├── data.py # Data structures and game data (card values, etc.)
+├── utils.py # Utility functions (input validation, display helpers)
+└── README.md # Project documentation
 
 ## 🚀 How to Run
 
