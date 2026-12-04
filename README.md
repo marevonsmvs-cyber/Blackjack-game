@@ -71,6 +71,8 @@ Technical Design — Data structures, game state, and key functions
 Biggest Challenge — Problem-solving approach
 Demo — Live demonstration of the game
 
+https://canva.link/7q9w0u8s1i3bir0
+
 The game is fully playable from the terminal.
 All user input is validated to prevent errors.
 Code is modular and well-documented for readability.
