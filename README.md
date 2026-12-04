@@ -36,7 +36,9 @@ A text-based terminal game built as part of the **Data Analyst Bootcamp** at **I
    cd <repo-folder>
 python main.ipynb
 
-📖 Key Concepts Demonstrated
+
+## 📖 Key Concepts Demonstrated
+
 Concept	Where It’s Used
 Lists	Deck of cards, player/dealer hands
 Dictionaries	Card values, game state tracking
@@ -46,18 +48,17 @@ Loops	while and for loops for game turns
 Modules	random, os, and custom modules
 Error Handling	try/except for input validation
 Documentation	Comments and docstrings throughout
-🧪 Game State
-The game state is stored in a dictionary and updated throughout gameplay:
 
-python
+## 🧪 Game State
+The game state is stored in a dictionary and updated throughout gameplay:
 
 game_state = {
     "score": 0,
     "lives": 3,
     "game_over": False
 }
-🎯 Presentation Slides
-This project was presented as part of the Ironhack Data Analyst Bootcamp final project week. The presentation covered:
+## 🎯 Presentation Slides
+This project was presented as part of the Ironhack Data Analyst Bootcamp first project week. The presentation covered:
 
 Introduction — Project title, assigned game, and author
 Game Overview — Objectives, win and lose conditions
@@ -65,7 +66,6 @@ Technical Design — Data structures, game state, and key functions
 Biggest Challenge — Problem-solving approach
 Demo — Live demonstration of the game
 
-📝 Notes
 The game is fully playable from the terminal.
 All user input is validated to prevent errors.
 Code is modular and well-documented for readability.
